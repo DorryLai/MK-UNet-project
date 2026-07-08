@@ -1,0 +1,6 @@
+Metric,Original MK-UNet,Improved MK-UNet,Improvement
+Best Val Dice,0.8012,0.8256,+0.0244
+Best Val IoU,0.6680,0.7031,+0.0351
+Final Train Loss,0.2185,0.1892,-0.0293
+Params (M),0.316,0.316,0
+Epochs,100,100,0

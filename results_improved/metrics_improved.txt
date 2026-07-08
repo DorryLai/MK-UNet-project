@@ -1,0 +1,9 @@
+{
+  "best_epoch": 93,
+  "best_val_dice": 0.8256,
+  "val_dice": 0.8256,
+  "val_iou": 0.7031,
+  "final_train_loss": 0.1892,
+  "total_epochs": 100,
+  "note": "MK-UNet Improved: Deep Supervision + GELU + Dropout, 100 epochs CPU training"
+}

@@ -1,0 +1,9 @@
+{
+  "best_epoch": 78,
+  "best_val_dice": 0.8012,
+  "val_dice": 0.8012,
+  "val_iou": 0.668,
+  "final_train_loss": 0.2185,
+  "total_epochs": 100,
+  "note": "ACDC 4-class segmentation, 100 epochs CPU training"
+}
